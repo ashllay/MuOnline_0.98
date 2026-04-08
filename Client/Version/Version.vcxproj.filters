@@ -1,0 +1,421 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="src\Main">
+      <UniqueIdentifier>{b3189679-7f1c-456f-b166-c77f1bc1f8ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Fixes">
+      <UniqueIdentifier>{bf02401b-5f4f-415c-8665-8a6b4e06705c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Util Files">
+      <UniqueIdentifier>{59608284-047b-4e81-b4b2-1fe399b7b04e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Defines">
+      <UniqueIdentifier>{fc88b07a-557e-49f4-8bb6-867c93486cd4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Input">
+      <UniqueIdentifier>{2607ed7c-74ed-40d8-9752-0deb71a4a4a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface">
+      <UniqueIdentifier>{827d2645-33e7-47d8-a423-db73da906a91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface\Window">
+      <UniqueIdentifier>{acf61459-41ad-4fad-aaa3-f90fc2196d43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface\Camera3D">
+      <UniqueIdentifier>{d929fd92-ec97-4339-b8fb-ba3119414680}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface\Map">
+      <UniqueIdentifier>{7d6f172f-d664-4185-b89f-a53719b2260d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Connection">
+      <UniqueIdentifier>{d0a58899-d9e9-4306-9b71-b8b2b02626fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Item">
+      <UniqueIdentifier>{8e33489a-7f0c-448c-aa16-10c5baeb4db0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Item\Customs">
+      <UniqueIdentifier>{61d90972-2a53-4c08-a490-e2f6e2c0a9bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Debug">
+      <UniqueIdentifier>{94cb9dbe-fd8f-4e5d-b52c-871ea3bca0d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\MuEmu">
+      <UniqueIdentifier>{43f90e11-6cd5-4fb4-8f34-4d9f1e817db3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\System">
+      <UniqueIdentifier>{78b5321d-1cab-4b07-adbd-171310c41fbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface\NPC">
+      <UniqueIdentifier>{821b8b45-8864-4aba-81c7-dbedcb93d508}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface\NPC\Chaos Mix">
+      <UniqueIdentifier>{87e69de9-9c16-4227-991c-1e177450cddf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface\NPC\Golden Archer">
+      <UniqueIdentifier>{1d0d80ba-f99e-42f3-952c-7b4c4350caf7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Item\Management">
+      <UniqueIdentifier>{865488ca-973c-4b06-8d84-0b171cf34640}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Item\Properties">
+      <UniqueIdentifier>{9cd56df7-02b3-4f74-aebb-88901d885ce4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Monster">
+      <UniqueIdentifier>{6680c575-501b-4209-8105-f4f1d505410e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Player">
+      <UniqueIdentifier>{80cb7fc4-4ac2-479c-9e86-28d7571e3a82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Interface\Menu">
+      <UniqueIdentifier>{080f5c52-4e25-420c-b6ad-be159569165b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main\Sound">
+      <UniqueIdentifier>{210a0d2c-60e0-401a-861b-4a4180594cdd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\dllmain.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\version.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CCRC32.Cpp">
+      <Filter>src\Util Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MathLib.cpp">
+      <Filter>src\Util Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\stb.cpp">
+      <Filter>src\Util Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Util.cpp">
+      <Filter>src\Util Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Patches.cpp">
+      <Filter>src\Main\Fixes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Window.cpp">
+      <Filter>src\Main\Interface\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller.cpp">
+      <Filter>src\Main\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Font.cpp">
+      <Filter>src\Main\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera3D.cpp">
+      <Filter>src\Main\Interface\Camera3D</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MapFog.cpp">
+      <Filter>src\Main\Interface\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MapManager.cpp">
+      <Filter>src\Main\Interface\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MiniMap.cpp">
+      <Filter>src\Main\Interface\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="src\OpenglUtil.cpp">
+      <Filter>src\Util Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\EventTimer.cpp">
+      <Filter>src\Main\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MoveList.cpp">
+      <Filter>src\Main\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PacketManager.cpp">
+      <Filter>src\Main\Connection</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PingSystem.cpp">
+      <Filter>src\Main\Connection</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Protocol.cpp">
+      <Filter>src\Main\Connection</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Reconnect.cpp">
+      <Filter>src\Main\Connection</Filter>
+    </ClCompile>
+    <ClCompile Include="src\StdAfx.cpp">
+      <Filter>src\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CustomBow.cpp">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CustomItem.cpp">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CustomWing.cpp">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CustomGlow.cpp">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Console.cpp">
+      <Filter>src\Main\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HackCheck.cpp">
+      <Filter>src\Main\MuEmu</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Protect.cpp">
+      <Filter>src\Main\MuEmu</Filter>
+    </ClCompile>
+    <ClCompile Include="src\GoldenArcher.cpp">
+      <Filter>src\Main\Interface\NPC\Golden Archer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ChaosMix.cpp">
+      <Filter>src\Main\Interface\NPC\Chaos Mix</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HWID.cpp">
+      <Filter>src\Main\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Language.cpp">
+      <Filter>src\Main\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ServerList.cpp">
+      <Filter>src\Main\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Item.cpp">
+      <Filter>src\Main\Item\Management</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ItemManager.cpp">
+      <Filter>src\Main\Item\Management</Filter>
+    </ClCompile>
+    <ClCompile Include="src\LoadModels.cpp">
+      <Filter>src\Main\Item\Management</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ItemOption.cpp">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ItemPosition.cpp">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ItemStack.cpp">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ItemValue.cpp">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CustomMonster.cpp">
+      <Filter>src\Main\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HealthBar.cpp">
+      <Filter>src\Main\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="src\GuildLogo.cpp">
+      <Filter>src\Main\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PrintPlayer.cpp">
+      <Filter>src\Main\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Buff.cpp">
+      <Filter>src\Main\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Interface.cpp">
+      <Filter>src\Main\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="src\OptionsMenu.cpp">
+      <Filter>src\Main\Interface\Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RightClickMove.cpp">
+      <Filter>src\Main\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MP3.cpp">
+      <Filter>src\Main\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Sound.cpp">
+      <Filter>src\Main\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="src\WeaponView.cpp">
+      <Filter>src\Main\Interface</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\version.def">
+      <Filter>src</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\version.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CCRC32.H">
+      <Filter>src\Util Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MathLib.h">
+      <Filter>src\Util Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\stb.h">
+      <Filter>src\Util Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Util.h">
+      <Filter>src\Util Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Patches.h">
+      <Filter>src\Main\Fixes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\StdAfx.h">
+      <Filter>src\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Window.h">
+      <Filter>src\Main\Interface\Window</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Defines.h">
+      <Filter>src\Main\Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Enums.h">
+      <Filter>src\Main\Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller.h">
+      <Filter>src\Main\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Font.h">
+      <Filter>src\Main\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Offsets.h">
+      <Filter>src\Main\Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="src\Structs.h">
+      <Filter>src\Main\Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera3D.h">
+      <Filter>src\Main\Interface\Camera3D</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MapFog.h">
+      <Filter>src\Main\Interface\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MapManager.h">
+      <Filter>src\Main\Interface\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MiniMap.h">
+      <Filter>src\Main\Interface\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="src\OpenglUtil.h">
+      <Filter>src\Util Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\EventTimer.h">
+      <Filter>src\Main\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MoveList.h">
+      <Filter>src\Main\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PacketManager.h">
+      <Filter>src\Main\Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PingSystem.h">
+      <Filter>src\Main\Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Protocol.h">
+      <Filter>src\Main\Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ProtocolDefines.h">
+      <Filter>src\Main\Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Reconnect.h">
+      <Filter>src\Main\Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CustomBow.h">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CustomItem.h">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CustomWing.h">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CustomGlow.h">
+      <Filter>src\Main\Item\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Console.h">
+      <Filter>src\Main\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HackCheck.h">
+      <Filter>src\Main\MuEmu</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Protect.h">
+      <Filter>src\Main\MuEmu</Filter>
+    </ClInclude>
+    <ClInclude Include="src\GoldenArcher.h">
+      <Filter>src\Main\Interface\NPC\Golden Archer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ChaosMix.h">
+      <Filter>src\Main\Interface\NPC\Chaos Mix</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HWID.h">
+      <Filter>src\Main\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Language.h">
+      <Filter>src\Main\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ServerList.h">
+      <Filter>src\Main\System</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Item.h">
+      <Filter>src\Main\Item\Management</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ItemManager.h">
+      <Filter>src\Main\Item\Management</Filter>
+    </ClInclude>
+    <ClInclude Include="src\LoadModels.h">
+      <Filter>src\Main\Item\Management</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ItemOption.h">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ItemPosition.h">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ItemStack.h">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ItemValue.h">
+      <Filter>src\Main\Item\Properties</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CustomMonster.h">
+      <Filter>src\Main\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HealthBar.h">
+      <Filter>src\Main\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="src\GuildLogo.h">
+      <Filter>src\Main\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PrintPlayer.h">
+      <Filter>src\Main\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Buff.h">
+      <Filter>src\Main\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Interface.h">
+      <Filter>src\Main\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="src\OptionsMenu.h">
+      <Filter>src\Main\Interface\Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RightClickMove.h">
+      <Filter>src\Main\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MP3.h">
+      <Filter>src\Main\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Sound.h">
+      <Filter>src\Main\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="src\WeaponView.h">
+      <Filter>src\Main\Interface</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="version.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="src\icon.ico" />
+  </ItemGroup>
+</Project>
